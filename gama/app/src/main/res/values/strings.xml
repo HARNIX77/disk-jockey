@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Disk Jockey</string>
+
+    <!-- Menu -->
+    <string name="menu_play">PLAY</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_difficulty">DIFFICULTY</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">EASY</string>
+    <string name="difficulty_medium">MEDIUM</string>
+    <string name="difficulty_hard">HARD</string>
+
+    <!-- Game -->
+    <string name="game_paused">PAUSED</string>
+    <string name="game_ready">TAP TO START</string>
+    <string name="game_score_format">%d — %d</string>
+
+    <!-- End Screen -->
+    <string name="end_you_win">YOU WIN!</string>
+    <string name="end_you_lose">YOU LOSE</string>
+    <string name="end_replay">REPLAY</string>
+    <string name="end_menu">MENU</string>
+    <string name="end_score_format">Final Score: %d — %d</string>
+
+    <!-- Settings -->
+    <string name="settings_sound">Sound</string>
+    <string name="settings_music">Music</string>
+    <string name="settings_vibration">Vibration</string>
+</resources>

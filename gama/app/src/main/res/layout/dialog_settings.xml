@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_bg"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:layout_margin="16dp">
+
+    <TextView
+        style="@style/NeonSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_settings"
+        android:textColor="@color/neon_pink"
+        android:shadowColor="@color/neon_pink"
+        android:textSize="24sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Sound Toggle -->
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switch_sound"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/settings_sound"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        android:checked="true"
+        app:thumbTint="@color/neon_cyan"
+        app:trackTint="@color/button_bg" />
+
+    <!-- Music Toggle -->
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switch_music"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/settings_music"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        android:checked="true"
+        app:thumbTint="@color/neon_purple"
+        app:trackTint="@color/button_bg" />
+
+    <!-- Vibration Toggle -->
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switch_vibration"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/settings_vibration"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        android:checked="true"
+        app:thumbTint="@color/neon_magenta"
+        app:trackTint="@color/button_bg" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Close button -->
+    <TextView
+        android:id="@+id/btn_settings_close"
+        style="@style/NeonButton.Pink"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="CLOSE"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+</LinearLayout>

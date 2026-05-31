@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <!-- The Custom GameView rendering the board, puck, mallets, and score -->
+    <com.diskjockey.game.GameView
+        android:id="@+id/game_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_bottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- READY / START OVERLAY -->
+    <RelativeLayout
+        android:id="@+id/ready_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#60050510"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:id="@+id/tv_tap_to_start"
+            style="@style/NeonSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/game_ready"
+            android:textSize="28sp"
+            android:textColor="@color/neon_cyan"
+            android:shadowColor="@color/neon_cyan"
+            android:shadowRadius="15" />
+    </RelativeLayout>
+
+    <!-- PAUSED OVERLAY -->
+    <LinearLayout
+        android:id="@+id/pause_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#D0050510"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/NeonTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_paused"
+            android:textColor="@color/neon_magenta"
+            android:shadowColor="@color/neon_magenta" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="60dp" />
+
+        <TextView
+            android:id="@+id/btn_resume"
+            style="@style/NeonButton"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:text="RESUME" />
+
+        <TextView
+            android:id="@+id/btn_pause_menu"
+            style="@style/NeonButton.Pink"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:text="@string/end_menu" />
+    </LinearLayout>
+
+    <!-- GAME OVER OVERLAY -->
+    <LinearLayout
+        android:id="@+id/game_over_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#E5050510"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_game_over_result"
+            style="@style/NeonTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/end_you_win"
+            android:textColor="@color/neon_cyan"
+            android:shadowColor="@color/neon_cyan" />
+
+        <TextView
+            android:id="@+id/tv_game_over_score"
+            style="@style/NeonSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Final Score: 0 — 0" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="60dp" />
+
+        <TextView
+            android:id="@+id/btn_replay"
+            style="@style/NeonButton"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:text="@string/end_replay" />
+
+        <TextView
+            android:id="@+id/btn_end_menu"
+            style="@style/NeonButton.Pink"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:text="@string/end_menu" />
+    </LinearLayout>
+
+    <!-- Pause indicator button in top corner during gameplay -->
+    <ImageButton
+        android:id="@+id/btn_pause"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/card_bg"
+        android:src="@android:drawable/ic_media_pause"
+        android:tint="@color/neon_cyan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:contentDescription="Pause Game" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

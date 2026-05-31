@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neon Cyberpunk Palette -->
+    <color name="neon_cyan">#00F0FF</color>
+    <color name="neon_magenta">#FF00E5</color>
+    <color name="neon_purple">#9D00FF</color>
+    <color name="neon_pink">#FF2D95</color>
+    <color name="neon_blue">#0066FF</color>
+    <color name="neon_green">#39FF14</color>
+
+    <!-- Background -->
+    <color name="bg_dark">#0A0A1A</color>
+    <color name="bg_darker">#050510</color>
+    <color name="bg_card">#12122A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#EEEEFF</color>
+    <color name="text_secondary">#8888AA</color>
+
+    <!-- UI Elements -->
+    <color name="button_bg">#1A1A3A</color>
+    <color name="button_border">#00F0FF</color>
+    <color name="divider">#2A2A4A</color>
+</resources>

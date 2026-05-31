@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DiskJockey" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_darker</item>
+        <item name="android:navigationBarColor">@color/bg_darker</item>
+        <item name="android:colorPrimary">@color/neon_cyan</item>
+        <item name="android:colorAccent">@color/neon_magenta</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="Theme.DiskJockey.Fullscreen">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Neon Button Style -->
+    <style name="NeonButton">
+        <item name="android:textColor">@color/neon_cyan</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:paddingStart">32dp</item>
+        <item name="android:paddingEnd">32dp</item>
+        <item name="android:background">@drawable/neon_button_bg</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="NeonButton.Pink">
+        <item name="android:textColor">@color/neon_magenta</item>
+        <item name="android:background">@drawable/neon_button_pink_bg</item>
+    </style>
+
+    <style name="NeonButton.Purple">
+        <item name="android:textColor">@color/neon_purple</item>
+        <item name="android:background">@drawable/neon_button_purple_bg</item>
+    </style>
+
+    <!-- Title Style -->
+    <style name="NeonTitle">
+        <item name="android:textColor">@color/neon_cyan</item>
+        <item name="android:textSize">48sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:shadowColor">@color/neon_cyan</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">20</item>
+    </style>
+
+    <style name="NeonSubtitle">
+        <item name="android:textColor">@color/neon_magenta</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.3</item>
+        <item name="android:shadowColor">@color/neon_magenta</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">12</item>
+    </style>
+</resources>

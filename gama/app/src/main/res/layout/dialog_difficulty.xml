@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_bg"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:layout_margin="16dp">
+
+    <TextView
+        style="@style/NeonSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_difficulty"
+        android:textColor="@color/neon_purple"
+        android:shadowColor="@color/neon_purple"
+        android:textSize="24sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- EASY option -->
+    <TextView
+        android:id="@+id/btn_diff_easy"
+        style="@style/NeonButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/difficulty_easy"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+    <!-- MEDIUM option -->
+    <TextView
+        android:id="@+id/btn_diff_medium"
+        style="@style/NeonButton.Purple"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/difficulty_medium"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+    <!-- HARD option -->
+    <TextView
+        android:id="@+id/btn_diff_hard"
+        style="@style/NeonButton.Pink"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/difficulty_hard"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+</LinearLayout>
